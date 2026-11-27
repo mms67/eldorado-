@@ -1,0 +1,3 @@
+{"appId":"com.eldorado.game","appName":"Eldorado","webDir":"www",
+ "server":{"androidScheme":"http","cleartext":true},
+ "android":{"allowMixedContent":true,"backgroundColor":"#000000"}}
